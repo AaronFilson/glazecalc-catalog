@@ -1020,6 +1020,12 @@ describe('Paste-in import: titles, notes, totals and additions', () => {
     }
   });
 
+  test('knows the addition headings of the Caucasus, Balkan and Central Asian languages', () => {
+    for (const heading of ['დანამატები', 'Дадаткі:', 'Додатоци', 'Goşundylar', 'Нэмэлт (%)', 'Кошумчалар']) {
+      assert.equal(one('Custer 50\nSilica 50\n' + heading + '\nRutile 4').lines[2].addition, true, heading);
+    }
+  });
+
   test('knows the addition headings the Asian languages use, including the one each paste help names', () => {
     const headings = [
       ...['追加分', '外割', '着色剤', '추가', '첨가제', '발색제', '外加', '添加剂', '著色劑'],

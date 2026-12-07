@@ -7,6 +7,8 @@ here.
 
 Adds 12 regional and historical raw materials for the top-20 markets Famous Glazes collection.
 
+- `data/materials.ndjson`: `PYRAX RG`'s note reads "firing shrinkage, moisture expansion" (a space was missing after the comma); `test/outputs.json` follows.
+- `paste.ts`: knows the additions headings of Georgian (`დანამატები`), Belarusian (`дадаткі`), Macedonian (`додатоци`), Turkmen (`goşundylar`), Mongolian (`нэмэлт`) and Kyrgyz (`кошумчалар`).
 - `data/materials.ndjson`: adds `Jaipur Soda-Lime Glass Cullet (Powdered Glass)`, `Lampang Kaolin`, `Vietnam Rice Husk Ash (Tro trấu)`, `Trúc Thôn White Clay (Đất sét trắng Trúc Thôn)`, `Slaked Lime (Calcium Hydroxide)`, `Mount Pinatubo Volcanic Ash (Lahar)`, `Bijoypur White Clay (Netrokona)`, `Matari Potash Feldspar (Nigeria)`, `Abuja Clay`, `Ababi Basalt (Bali)`, `Bangka Kaolin (Indonesia)` and `Minas Gerais Spodumene-Albite Pegmatite`.
 
 ## 0.2.0 (2026-11-25)

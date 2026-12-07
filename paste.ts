@@ -429,6 +429,8 @@ const ADD_HEADINGS = new Set(
     'สารเติมแต่ง|ส่วนที่เติมเพิ่ม|ส่วนเติม|เติมเพิ่ม|สารให้สี|' +
     'phụ gia|chất phụ gia|phần thêm|thêm|bổ sung|chất tạo màu|chất màu|' +
     'tambahan|bahan tambahan|aditif|bahan aditif|zat aditif|pewarna|zat pewarna|' +
+    // Georgian, Belarusian, Macedonian, Turkmen, Mongolian and Kyrgyz (Glazecalc's Round 19 languages).
+    'დანამატები|დანამატი|საღებარები|дадаткі|дадатак|додатоци|додаток|goşundylar|goşundy|нэмэлт|нэмэлтүүд|кошумчалар|кошумча|' +
     // Arabic (without vowel marks: headingOf drops them).
     'إضافات|الإضافات|إضافة|الإضافة|اضافات|ملونات|الملونات|مواد ملونة|المواد الملونة|ملون|أصباغ|الأصباغ|صبغات|الصبغات|' +
     'صبغة|أكاسيد|الأكاسيد|أكاسيد وملونات|الملونات والإضافات|' +
