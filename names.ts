@@ -84,7 +84,15 @@ const GENERIC_NAMES: ReadonlyArray<GenericName> = deepFreeze<GenericName[]>([
       'Tile #6 Kaolin',
       'China Clay',
       'Standard Porcelain China Clay',
-      'Wilco UPF Kaolin'
+      'Wilco UPF Kaolin',
+      'McNamee Kaolin',
+      'Pioneer Kaolin',
+      'Diamond Kaolin',
+      'Premiere D-10 Kaolin',
+      'Kingsley Kaolin',
+      'OptiKasT Kaolin',
+      'Helmer Kaolin',
+      'Ione Kaolin'
     ]
   },
   {
